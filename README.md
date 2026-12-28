@@ -14,7 +14,7 @@ Soy **QA Tester y analista de calidad de software**, Técnico Superior en Inform
 
 También **desarrollo mis propias aplicaciones**, desde la documentación técnica hasta el despliegue, y las pruebo con el mismo criterio que aplico como QA.
 
-## 🧪 Proyecto destacado de QA
+## 🧪 Proyectos destacados de QA
 
 <a href="https://github.com/Eduardojr14/Proyecto-E2E-OpenCart">
   <img src="assets/opencart.png" alt="OpenCart E2E: pruebas de interfaz y API con Cypress" width="420" align="right">
@@ -30,6 +30,23 @@ Automatización de los flujos críticos de una tienda online.
 - Plan de pruebas, casos documentados y consultas **SQL** para verificar los pedidos
 
 `Cypress` `JavaScript` `API` `SQL` `CI/CD`
+
+<br clear="both">
+
+<a href="https://github.com/Eduardojr14/Proyecto-E2E-SauceDemo">
+  <img src="assets/saucedemo.png" alt="SauceDemo E2E: pruebas multinavegador con Playwright" width="420" align="right">
+</a>
+
+### [Proyecto-E2E-SauceDemo](https://github.com/Eduardojr14/Proyecto-E2E-SauceDemo)
+
+Automatización de la compra completa en una tienda de demostración.
+
+- **26 pruebas en 3 navegadores:** Chromium, Firefox y WebKit
+- Login, inventario y filtros, carrito, checkout, confirmación y logout
+- Arquitectura **Page Object Model**, con vídeo y captura de cada fallo
+- **GitHub Actions** en cada push, plan de pruebas y casos documentados
+
+`Playwright` `JavaScript` `POM` `CI/CD`
 
 <br clear="both">
 
@@ -184,7 +201,7 @@ Aplicación que lleva una estancia desde la foto o el plano hasta la propuesta p
 
 <img src="assets/como-la-patena.png" alt="Como la Patena: página web y gestión de averías" width="420" align="right">
 
-Dos desarrollos para una empresa de servicios integrales de Valladolid. **Me encargué del desarrollo y de las pruebas.**
+Dos desarrollos para una empresa de servicios integrales de Valladolid. **Programé e hice las pruebas de ambos**, con la revisión y las ideas de color de Mauro A. Nieto.
 
 - **Página web** de la empresa: servicios, contacto, galería y reseñas
 - **Aplicación de averías:** conecta con la empresa a quienes viven en los pisos que ha reformado
