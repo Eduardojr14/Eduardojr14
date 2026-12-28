@@ -24,7 +24,7 @@ También **desarrollo mis propias aplicaciones**, desde la documentación técni
 
 Automatización de los flujos críticos de una tienda online.
 
-- **37 pruebas** de interfaz y API: registro, login, búsqueda, carrito, checkout y wishlist
+- **Pruebas** de interfaz y API: registro, login, búsqueda, carrito, checkout y wishlist
 - Arquitectura **Page Object Model**
 - **GitHub Actions** ejecuta la suite de API y smoke en cada push, con reportes Mochawesome
 - Plan de pruebas, casos documentados y consultas **SQL** para verificar los pedidos
@@ -41,7 +41,7 @@ Automatización de los flujos críticos de una tienda online.
 
 Automatización de la compra completa en una tienda de demostración.
 
-- **26 pruebas en 3 navegadores:** Chromium, Firefox y WebKit
+- **Pruebas en 3 navegadores:** Chromium, Firefox y WebKit
 - Login, inventario y filtros, carrito, checkout, confirmación y logout
 - Arquitectura **Page Object Model**, con vídeo y captura de cada fallo
 - **GitHub Actions** en cada push, plan de pruebas y casos documentados
